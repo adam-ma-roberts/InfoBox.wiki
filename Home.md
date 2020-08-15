@@ -47,19 +47,35 @@ OpenSemanticSearch, Debian Package (400mb)
 
 https://opensemanticsearch.org/download/
 
-CD3WD ISO Archive 
+CD3WD ISO Archive (25Gb)
 
-Kiwix installer 
+https://archive.org/details/2012_cdw3d_dvd_set
+
+Kiwix Readers 
+
+https://www.kiwix.org/en/downloads/kiwix-reader/
+
+Kiwix Server 
+
+https://www.kiwix.org/en/downloads/kiwix-serve/
 
 Zim data files 
+
+https://download.kiwix.org/zim/
 
 Maparative 
 
 OSM Tiles zoom 1 to 10 
 
+https://github.com/adam-ma-roberts/OSM-Wold-Tiles
+
 OSM archives 
 
+https://download.geofabrik.de/index.html
+
 Leaflet
+
+https://leafletjs.com/download.html
 
 
 ## Initial Installation 
