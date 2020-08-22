@@ -66,7 +66,9 @@ So in SSH type,
 
 "chown -r pi srv" this makes your user the owner of the folder srv and all sub folders 
 
-"chmod -r 755 srv" this modifies the read / write permissions to the folder for you to write and everyone read. 
+"chmod -r 755 srv" this modifies the read / write permissions to the folder for you to write and everyone read 
+
+"stat srv" this shows details about the "srv" folder, so you can check the permissions. 
 
 Now you can use SCP (Win SCP on windows) to fill with your files. 
 
