@@ -28,6 +28,7 @@ After your first login you are encouraged to change your password. You don't hav
 first run OS updates, 
 
 "sudo apt-get update"
+
 "sudo apt-get upgrade"
 
 then install webmin, 
