@@ -9,15 +9,15 @@ CD3WD ISO Archive (25Gb)
 
 https://archive.org/details/2012_cdw3d_dvd_set
 
-Zim data files
+Zim data files (200Gb+)
 
 https://download.kiwix.org/zim/
 
-OSM Tiles zoom 1 to 10
+OSM Tiles zoom 1 to 10 (<10GB)
 
 https://github.com/adam-ma-roberts/OSM-Wold-Tiles
 
-OSM archives
+OSM archives (50Gb+)
 
 https://download.geofabrik.de/index.html
 
@@ -61,6 +61,8 @@ Zim data files
 https://download.kiwix.org/zim/
 
 Maparative
+
+http://maperitive.net/
 
 OSM Tiles zoom 1 to 10
 
