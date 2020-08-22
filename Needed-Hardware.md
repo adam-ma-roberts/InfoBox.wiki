@@ -5,7 +5,7 @@ RaspberryPi
 
 A suitable Case
 
-A large MicroSD Card
+A large MicroSD Card (i use 512GB)
 
 You also need a way to write to the MicroSD card,
 
