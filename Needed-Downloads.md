@@ -1,5 +1,28 @@
-## Need Downloads
+## Large Downloads
 
+Most of the downloads are relatively small and can be done with out much inconvenience during the setup process. 
+
+But these are the bigger downloads that you may need to leave running for hours. 
+
+
+CD3WD ISO Archive (25Gb)
+
+https://archive.org/details/2012_cdw3d_dvd_set
+
+Zim data files
+
+https://download.kiwix.org/zim/
+
+OSM Tiles zoom 1 to 10
+
+https://github.com/adam-ma-roberts/OSM-Wold-Tiles
+
+OSM archives
+
+https://download.geofabrik.de/index.html
+
+
+## Other Downloads
 
 Raspberry PI OS, lite is fine (450mb)
 
@@ -24,10 +47,6 @@ http://www.webmin.com/
 OpenSemanticSearch, Debian Package (400mb)
 
 https://opensemanticsearch.org/download/
-
-CD3WD ISO Archive (25Gb)
-
-https://archive.org/details/2012_cdw3d_dvd_set
 
 Kiwix Readers
 
