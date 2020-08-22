@@ -9,9 +9,9 @@ A large MicroSD Card
 
 You also need a way to write to the MicroSD card,
 
-A SD Card reader / writer with a SD to MicroSD adapter.
+> A SD Card reader / writer with a SD to MicroSD adapter.
 
-A MicroSD card reader / writer.
+> A MicroSD card reader / writer.
 
 A small network cable
 
