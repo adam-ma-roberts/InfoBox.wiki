@@ -21,16 +21,6 @@ So in SSH type,
 
 "stat srv" this shows details about the "srv" folder, so you can check the permissions. 
 
-Now you can use SCP (Win SCP on windows) to fill with your files. 
-
-I normally make some sub folders 
-
-> "Data" for CD3WD and other data sources
-
-> "Geodata" for maps / mapping data 
-
-> "Kiwix" for all the zim files and library 
-
 
 ## Apache Config 
 
@@ -62,3 +52,19 @@ It will then ask about the file name, leave as is, we want to over write the fil
 
 Then we want to leave nano editor, so pres Ctrl + X 
 
+You now may want to reboot your RaspberryPi
+
+"sudo reboot" 
+
+
+## You can transfer some files over
+
+Now you can use SCP (Win SCP on windows) to fill with your files. 
+
+I normally make some sub folders 
+
+> "Data" for CD3WD and other data sources
+
+> "Geodata" for maps / mapping data 
+
+> "Kiwix" for all the zim files and library 
