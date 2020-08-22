@@ -56,21 +56,9 @@ Kiwix Server
 
 https://www.kiwix.org/en/downloads/kiwix-serve/
 
-Zim data files
-
-https://download.kiwix.org/zim/
-
 Maparative
 
 http://maperitive.net/
-
-OSM Tiles zoom 1 to 10
-
-https://github.com/adam-ma-roberts/OSM-Wold-Tiles
-
-OSM archives
-
-https://download.geofabrik.de/index.html
 
 Leaflet
 
