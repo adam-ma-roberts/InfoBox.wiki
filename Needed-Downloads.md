@@ -73,3 +73,6 @@ https://osmand.net/downloads
 
 These are some other good sources for data you may want to keep copies off, 
 
+Text Books for basic learning 
+
+
