@@ -22,7 +22,7 @@ OSM archives (50Gb+)
 https://download.geofabrik.de/index.html
 
 
-## Other Downloads
+## Smaller Downloads
 
 Raspberry PI OS, lite is fine (450mb)
 
@@ -66,4 +66,10 @@ https://leafletjs.com/download.html
 
 OsmAnd Android / Windows App
 
-https://osmand.net/downloads
+https://osmand.net/downloads 
+
+
+## Other Downloads
+
+These are some other good sources for data you may want to keep copies off, 
+
