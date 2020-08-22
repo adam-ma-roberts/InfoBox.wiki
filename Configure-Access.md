@@ -39,6 +39,21 @@ You should now be able to navigate in windows explorer to \\raspberrypi\ and see
 
 So that the main data can be accessed by a web browser 
 
+Again in Webmin, in the left menu, "Servers" and "Apache Webserver" 
+
+Choose "Create Virtual Host", 
+
+On Port input 8182
+
+Document Root choose /srv/ 
+
+Select "Create" 
+
+Then go to "System", "Bootup and Shutdown" 
+
+Select "Apache2" and "Apache2.service" and then go to the bottom and click restart
+
+
 ## Directory listings 
 
 So that all files can be accessed viewed 
