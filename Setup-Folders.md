@@ -30,3 +30,35 @@ I normally make some sub folders
 > "Geodata" for maps / mapping data 
 
 > "Kiwix" for all the zim files and library 
+
+
+## Apache Config 
+
+We need to tell Apache webserver that it is allowed to use some other port, 
+
+> 8181 - is going to be for Kiwix, but it will do this
+
+> 8182 - is going to be for files, we do need to allow this
+
+> 8183 - is possibly for SSL, later 
+
+So got to the correct directory, 
+
+"cd /etc/apache2/" this moves us to the Apache config files
+
+"sudo nano ports.conf" this allows us to open and edit the ports config file. 
+
+Use your arrow keys, navigate to under "Listen 80" 
+
+and add "Listen 8182"
+
+Then again navigate to under "Listen 443" 
+
+and add "Listen 8283" 
+
+Then press Ctrl + O (letter not number) to Output the file (save it), 
+
+It will then ask about the file name, leave as is, we want to over write the file, so press Enter 
+
+Then we want to leave nano editor, so pres Ctrl + X 
+
