@@ -2,6 +2,10 @@
 
 Do the default Raspbian OS setup, 
 
+Raspberry PI OS, lite is fine (450mb). 
+
+We do not need GUI and can add this later if wanted, could do with saving space on the SD card so smaller OS is better. 
+
 https://www.raspberrypi.org/documentation/installation/installing-images/README.md 
 
 Before your initial boot, enable SSH access headless from boot. 
